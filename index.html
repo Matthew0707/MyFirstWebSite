@@ -1,14 +1,38 @@
-<!doctype html>
-<html dir="ltr" lang="ru">
+<!DOCTYPE html>
+
+<html lang="en">
 <head>
-  <title> Мой сайт</title>
   <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous">
+  <style>
+  .rounded-img {
+    width: 60%;
+    border-radius: 50%;
+
+  }
+  </style>
 </head>
 <body>
-<h1> Привет!</h1>
-<button  style="color: red; background: black; border-color: blueviolet"> Нажми </button>
-<div>
-<img src="icon.png"  alt="тут фото должно быть, если нет, значит не загрузилось"/>
+<div class="container text-center">
+  <div class="row">
+    <div class="col-lg-3 mx-auto">
+      <img class="rounded-img" src="hotdog.png" alt="звездочка"/>
+      <h1 class="fw-light"> Бернат Матвей</h1>
+      <p class="lead text-muted"> hello my friend. lalalalalala lalalala lalla alallalala lalalala llalala lalalalallalalal aalalala lalala lalalal alalalalal alalal alalalalalala</p>
+      <a href="https://t.me/popcorn1600" target="_blank" class="btn btn-primary">
+        Мой аккаунт Telegram
+      </a>
+    </div>
+
+  </div>
+
 </div>
+
 </body>
 </html>
